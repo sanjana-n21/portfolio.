@@ -4,9 +4,7 @@ A personal portfolio website designed and developed to showcase my journey as a 
 
 ## 📌 Project Overview
 
-This project is my first personal website, built to create an online space where I can present my work, technical interests and progress in cybersecurity.
-
-I wanted to build the website from scratch, understand how its different components work, and deploy it so that it could be accessed publicly.
+This project is my first website as a project, built to create an online space where I can present my work, technical interests and progress in cybersecurity.
 
 ##  Technologies Used
 
